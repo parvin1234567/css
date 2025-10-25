@@ -1,0 +1,45 @@
+.card-row {
+  display: flex;
+  gap: 20px; /* space between cards */
+  margin: 40px 0;
+}
+
+.card {
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  flex: 1 1 0;
+  min-width: 250px;
+  max-width: 350px;
+  border-radius: 7px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-info {
+  padding: 16px;
+}
+
+.card-info p {
+  color: #666;
+  font-size: 14px;
+  margin: 0 0 4px 0;
+}
+
+.card-info h4 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  color: #222;
+}
+
+.card-info a {
+  font-weight: bold;
+  color: #0077cc;
+  text-decoration: none;
+}
